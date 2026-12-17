@@ -1,6 +1,6 @@
 ---
 name: song-reconstruction
-description: "从走带视频、制作直播、钢琴卷帘截图、分轨或纯音频扒谱、扒带、扒曲，按指定版本还原音符、编排、音色与混音，制作 MIDI 或可编辑 DAW 工程。Use for music transcription and song remakes from DAW playback videos, production streams, stems or audio alone. For just an Ableton Fat Rack or MEAT RACK, use ableton-fat-rack-reconstructor."
+description: "从走带视频、制作直播、钢琴卷帘截图、完整歌曲或分轨扒谱、扒带、扒曲，自动调用可用的离线音源分离工具，分析各声部并生成可编辑 MIDI 草稿，按指定版本还原编排、音色与混音。Use for song transcription and remakes from DAW playback videos, production streams, full mixes or stems. Automatically discover offline separation tools, analyze stems and make editable MIDI drafts. For just an Ableton Fat Rack or MEAT RACK, use ableton-fat-rack-reconstructor."
 ---
 
 # 扒谱复现（Song Reconstruction）
@@ -10,7 +10,8 @@ description: "从走带视频、制作直播、钢琴卷帘截图、分轨或纯
 ## 先定位，再听写
 
 - 有视频、截图或 PDF，按[走带和直播取证](references/video.md)建立素材时间与小节的对应关系。找回截图所在段落、完整回放和后来的改动。要求逐帧时覆盖指定范围内每一帧，保留帧表，报告只列有音乐意义的变化。
-- 只有音频，按[听写与声部分工](references/transcription.md)建立拍网、声部和音符。即使有画面，也要听同一拍的实际声音。无法从总混唯一读出的插件、预设和旋钮保留未知。
+- 只有音频或完整歌曲，先按[本地分轨与逐轨分析](references/stems.md)检查可用工具。默认使用本地可离线模型分轨，随后对各条分轨听写并生成 MIDI 草稿。用户指定 DAW、指定专用工具或本地模型效果不够时，可用计算机控制工具在独立工程操作已安装软件的分轨功能。已提供分轨时直接分析，不重复分离。
+- 无论是否分轨，按[听写与声部分工](references/transcription.md)建立拍网、声部和音符。即使有画面，也要听同一拍的实际声音。无法从音频唯一确定的插件、预设和旋钮保留未知。
 - 先挑能暴露主要问题的一小段，含首击、主句、回答和一次变化。核对后扩展到约定范围，不用一段循环冒充整曲。第二轮、过门和尾奏分别验收。
 
 ## 每个声部做两个独立判断
