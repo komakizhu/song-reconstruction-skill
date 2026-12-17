@@ -1,0 +1,4 @@
+interface:
+  display_name: "扒谱复现 › Ableton Fat Rack 复现（Ableton Fat Rack Reconstructor）"
+  short_description: "从截图、视频或工程核对效果架结构、宏映射和路由，记录复现缺口"
+  default_prompt: "用 $ableton-fat-rack-reconstructor 还原这条轨道上的效果架，区分原始设置和补偿处理。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "扒谱复现（Song Reconstruction）"
+  short_description: "从走带视频或音频扒出节奏、音符和声部，按证据复现可编辑工程"
+  default_prompt: "用 $song-reconstruction 从这段走带视频或音频扒谱，区分复现、采样和推测，并按指定范围交付。"
